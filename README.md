@@ -283,15 +283,6 @@ https://github.com/Rashini0926/weigh-lanka-service-system
 
 ---
 
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Rashini0926&theme=github-dark-blue&hide_border=true"/>
-
-</p>
-
----
 
 # 📈 Contribution Graph
 
@@ -302,27 +293,6 @@ https://github.com/Rashini0926/weigh-lanka-service-system
 </p>
 
 ---
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Rashini0926&theme=algolia&no-frame=true&row=1&column=6"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Rashini0926/Rashini0926/output/github-contribution-grid-snake.svg"/>
-
-</p>
-
----
-
 # 📫 Connect With Me
 
 <p align="left">
