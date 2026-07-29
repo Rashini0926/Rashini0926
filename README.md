@@ -1,81 +1,172 @@
-<!-- ======================= DARK TEAL GRADIENT BANNER ======================= -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16476A,100:0A2233&height=230&section=header&text=Rashini%20Wijesinghe&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40" />
-</p>
+<!--==================== HEADER ====================-->
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&pause=800&color=00CFFF&center=true&vCenter=true&width=600&lines=3rd+Year+IT+Undergraduate;Aspiring+Software+Engineer;Web+Development+%7C+QA+%7C+Problem+Solver" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:16476A,100:0A2233&text=Rashini%20Wijesinghe&fontColor=ffffff&fontSize=52&fontAlignY=40&animation=fadeIn"/>
 </p>
 
-<h2 align="center">💻 Passionate Learner | Dedicated Team Player</h2>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&color=00CFFF&center=true&vCenter=true&width=700&lines=3rd+Year+IT+Undergraduate;Aspiring+Software+Engineer;Web+Developer+%7C+QA+Enthusiast;Always+Learning+New+Technologies" />
+</p>
+
+<h3 align="center">
+Passionate about building clean, user-friendly and scalable software 🚀
+</h3>
 
 ---
 
-### 👀 Profile Visitors
-![Visitor Count](https://komarev.com/ghpvc/?username=Rashini0926&style=for-the-badge&color=16476A)
+## 👀 Profile Views
 
----
+<p align="center">
 
-## 🟢 Open To
-<p align="left">
-<img src="https://img.shields.io/badge/OPEN%20TO-INTERNSHIP-16476A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OPEN%20TO-WORK-0A2233?style=for-the-badge" />
+![](https://komarev.com/ghpvc/?username=Rashini0926&style=for-the-badge&color=16476A)
+
 </p>
 
 ---
 
-## ✨ About Me
-- 🎓 3rd Year IT Undergraduate at SLIIT
-- 🚀 Passionate about **Web Development, QA & Software Engineering**  
-- 🌱 Constantly improving skills  
-- 🎯 Currently seeking **Internship Opportunities**  
+# 💫 About Me
+
+🎓 3rd Year Information Technology Undergraduate at **SLIIT**
+
+💻 Interested in
+
+- Full Stack Web Development
+- Software Engineering
+- Quality Assurance
+- UI/UX
+
+🌱 Currently Learning
+
+- Node.js
+- Tailwind CSS
+- REST APIs
+
+🎯 Looking for
+
+- Software Engineering Internship
+- Web Development Internship
+- QA Internship
+
+⚡ Fun Fact
+
+> "I enjoy turning ideas into real applications."
 
 ---
 
-## 🛠️ Skills
+# 🛠 Tech Stack
 
-### ✅ Languages & Technologies
+### Languages
+
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,java,php,mysql" />
+<img src="https://skillicons.dev/icons?i=html,css,js,java,php,mysql"/>
 </p>
 
-### 🔧 Tools & Platforms
+### Frontend
+
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,idea,git,github,figma,postman" />
+<img src="https://skillicons.dev/icons?i=react,bootstrap"/>
 </p>
 
-### 📚 Currently Learning
+### Backend
+
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,tailwind" />
+<img src="https://skillicons.dev/icons?i=php,nodejs"/>
+</p>
+
+### Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql"/>
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,idea"/>
 </p>
 
 ---
 
+# 📊 GitHub Stats
 
-
-## 🔥 Contribution Streak
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Rashini0926&theme=dark&background=0A2233&ring=00cfff&fire=00cfff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Rashini0926&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rashini0926&layout=compact&theme=github_dark&hide_border=true"/>
+
 </p>
 
 ---
 
+# 🔥 GitHub Streak
 
-## 📈 Contribution Activity
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rashini0926&bg_color=0A2233&color=ffffff&line=00cfff&point=ffffff&area=true&area_color=16476A&hide_border=true"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Rashini0926&theme=github-dark-blue&hide_border=true"/>
+
 </p>
 
 ---
 
-## 🌐 Connect With Me
-<p align="left">
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rashini0926&theme=github-dark&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Rashini0926&theme=algolia&no-frame=true&margin-w=15&row=1"/>
+
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+| Project | Description |
+|----------|-------------|
+| 🛒 Ecommerce Platform | Laravel + React Full Stack Application |
+| 👨‍👩‍👧 Family Chore App | HCI Project |
+| 👴 Elder Companion System | Software Project |
+
+---
+
+# 🌍 Connect With Me
+
+<p>
+
 <a href="https://www.linkedin.com/in/rashini-wijesinghe">
-<img src="https://img.shields.io/badge/LinkedIn-16476A?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-16476A?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 </p>
 
-<!-- ======================= FOOTER ======================= -->
+---
+
+# 💬 Quote
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2233,100:16476A&height=120&section=footer" />
+
+> **"Success comes from continuous learning and consistent effort."**
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0A2233,100:16476A&section=footer"/>
+
 </p>
