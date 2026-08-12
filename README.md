@@ -65,12 +65,12 @@ I am continuously improving my knowledge in Software Engineering, Quality Assura
 
 # 🚀 Currently Working On
 
+- 🤖 AI Resume Optimizer with Gemini AI & Power BI Analytics
 - 🛒 Full Stack E-Commerce Platform (Laravel + React)
 - 🏫 Smart Campus Operations Hub
-- 🌱 Learning Spring Boot & Node.js
-- 🧪 Improving API Testing & Selenium Automation
-- 💼 Looking for Internship Opportunities
-
+- 🌱 Learning Spring Boot, Node.js & Cloud Technologies
+- 🧪 API Testing & Selenium Automation
+- 💼 Seeking Software Engineering & QA Internship Opportunities
 ---
 
 # 🛠 Tech Stack
@@ -162,6 +162,49 @@ https://github.com/Rashini0926/ecommerce-platform
 
 ---
 
+## 🤖 AI Resume Optimizer
+
+### Description
+
+An AI-powered Resume Optimization Platform that analyzes resumes against job descriptions using Google Gemini AI. The system provides ATS scoring, keyword matching analysis, improvement suggestions, resume history tracking, and interactive Power BI analytics dashboards.
+
+### Tech Stack
+
+- React + TypeScript
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Google Gemini AI
+- Power BI
+- REST APIs
+
+### Key Features
+
+- AI-Powered Resume Analysis
+- ATS Score Calculation (0–100)
+- Matched & Missing Keyword Detection
+- Personalized Resume Improvement Suggestions
+- Resume Analysis History Tracking
+- MongoDB Data Storage
+- Interactive Power BI Analytics Dashboard
+- ATS Score Trends & Insights
+- Job Role & Industry-Based Analytics
+- Responsive Modern UI
+
+### Analytics Dashboard
+
+- Average ATS Score
+- Highest & Lowest ATS Score
+- Resume Analysis Count
+- ATS Score Trend Over Time
+- ATS Score by Industry
+- ATS Score by Job Role
+- Interactive Filters
+
+### Repository
+
+🔗 https://github.com/Rashini0926/ai-resume-optimizer
+
 ## 🏫 SLIIT Nexus – Smart Campus Operations Hub
 
 ### Tech Stack
@@ -184,27 +227,6 @@ https://github.com/Rashini0926/it3030-paf-2026-smart-campus-WE-3.1-61
 
 ---
 
-## 🤖 AI Resume Optimizer
-
-### Tech Stack
-
-- React TypeScript
-- Node.js
-- Express.js
-- MongoDB
-
-### Features
-
-- Resume Parsing
-- AI Suggestions
-- Resume Optimization Score
-- Responsive Dashboard
-
-🔗 Repository
-
-https://github.com/Rashini0926/ai-resume-optimizer
-
----
 
 ## 🚌 Online Bus Ticket Booking Management
 
