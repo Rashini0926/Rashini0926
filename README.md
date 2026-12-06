@@ -88,55 +88,17 @@ I enjoy developing modern web and mobile applications, designing RESTful APIs, i
 ```typescript
 const rashini = {
   role: "Software Engineering & QA Enthusiast",
+  education: "Final-Year IT Undergraduate | SLIIT",
+  location: "Sri Lanka 🇱🇰",
 
-  education: {
-    degree: "BSc (Hons) Information Technology",
-    university: "SLIIT",
-    year: "Final Year"
-  },
+  interests: ["Full-Stack", "Mobile Development", "QA"],
+  stack: ["React", "Spring Boot", "Node.js", "Laravel", "Flutter"],
+  databases: ["MySQL", "MongoDB", "PostgreSQL"],
+  testing: ["Manual Testing", "API Testing", "Test Case Design"],
+  learning: ["Test Automation", "Cloud", "DevOps"],
 
-  code: [
-    "Java",
-    "JavaScript",
-    "TypeScript",
-    "Python",
-    "PHP",
-    "Dart",
-    "Kotlin",
-    "SQL"
-  ],
-
-  technologies: {
-    frontend: ["React", "Tailwind CSS", "Bootstrap"],
-    backend: ["Spring Boot", "Node.js", "Express.js", "Laravel"],
-    mobile: ["Flutter", "Android"],
-    databases: ["MySQL", "MongoDB", "PostgreSQL"],
-    cloud: ["Firebase", "Supabase", "Vercel"],
-    tools: ["Git", "GitHub", "Postman", "Docker"]
-  },
-
-  qualityAssurance: [
-    "Manual Testing",
-    "Functional Testing",
-    "API Testing",
-    "Test Case Design",
-    "Defect Reporting"
-  ],
-
-  currentlyLearning: [
-    "Test Automation",
-    "Cloud Computing",
-    "DevOps",
-    "Scalable System Architecture"
-  ],
-
-  openTo: [
-    "Software Engineering",
-    "Full-Stack Development",
-    "Quality Assurance"
-  ],
-
-  motto: "Code. Test. Learn. Improve. Repeat."
+  openTo: ["SE", "Full-Stack", "QA"],
+  motto: "Code. Test. Learn. Improve."
 };
 ```
 
