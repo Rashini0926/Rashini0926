@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:071B2D,50:16476A,100:0891B2&height=8&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D19,50:101B30,100:1B2B48&height=12&section=header"/>
 
 </div>
 
@@ -23,29 +23,29 @@
 Software Engineering · Full-Stack Development · Quality Assurance
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=0891B2&width=440&lines=Building+Modern+Applications;Developing+Secure+REST+APIs;Testing.+Debugging.+Improving.;Always+Learning+Something+New" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00A3C4&width=440&lines=Building+Modern+Applications;Developing+Secure+REST+APIs;Testing.+Debugging.+Improving.;Always+Learning+Something+New" alt="Typing Animation"/>
 
 <p>
 Passionate about building reliable, scalable and user-friendly software solutions.
 </p>
 
 <a href="https://portfolio-mu-beryl-31.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-071B2D?style=for-the-badge&logo=vercel&logoColor=22D3EE"/>
+<img src="https://img.shields.io/badge/Portfolio-080D19?style=for-the-badge&logo=vercel&logoColor=00D9FF"/>
 </a>
 <a href="https://www.linkedin.com/in/rashini-wijesinghe/">
-<img src="https://img.shields.io/badge/LinkedIn-16476A?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-101B30?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:rashinichamodika552@gmail.com">
-<img src="https://img.shields.io/badge/Email-071B2D?style=for-the-badge&logo=gmail&logoColor=22D3EE"/>
+<img src="https://img.shields.io/badge/Email-080D19?style=for-the-badge&logo=gmail&logoColor=00D9FF"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Rashini0926&label=Profile%20Views&color=0891B2&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=Rashini0926&label=Profile%20Views&color=1B2B48&style=flat-square"/>
 
-<img src="https://img.shields.io/github/followers/Rashini0926?label=Followers&style=flat-square&color=0891B2"/>
+<img src="https://img.shields.io/github/followers/Rashini0926?label=Followers&style=flat-square&color=1B2B48"/>
 
-<img src="https://img.shields.io/badge/Location-Sri%20Lanka-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Location-Sri%20Lanka-1B2B48?style=flat-square"/>
 
 </td>
 
@@ -59,7 +59,7 @@ Passionate about building reliable, scalable and user-friendly software solution
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0891B2,50:16476A,100:071B2D&height=4&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B2B48,50:101B30,100:080D19&height=4&section=footer"/>
 
 </div>
 
@@ -140,12 +140,12 @@ const rashini = {
 
 ### Testing & Quality Assurance
 
-<img src="https://img.shields.io/badge/Manual_Testing-071B2D?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/API_Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-<img src="https://img.shields.io/badge/Functional_Testing-16476A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Defect_Reporting-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Test_Case_Design-071B2D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Manual_Testing-080D19?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/API_Testing-1B2B48?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Selenium-101B30?style=for-the-badge&logo=selenium&logoColor=white"/>
+<img src="https://img.shields.io/badge/Functional_Testing-101B30?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Defect_Reporting-1B2B48?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Test_Case_Design-080D19?style=for-the-badge"/>
 
 </div>
 
@@ -171,7 +171,7 @@ An AI-powered resume analysis and optimization platform featuring resume parsing
 <br/><br/>
 
 <a href="https://github.com/Rashini0926/ai-resume-optimizer">
-<img src="https://img.shields.io/badge/View_Repository-071B2D?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/View_Repository-080D19?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
@@ -189,7 +189,7 @@ A smart campus operations management platform featuring resource booking, confli
 <br/><br/>
 
 <a href="https://github.com/Rashini0926/it3030-paf-2026-smart-campus-WE-3.1-61">
-<img src="https://img.shields.io/badge/View_Repository-071B2D?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/View_Repository-080D19?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
@@ -211,7 +211,7 @@ A full-stack e-commerce application with secure authentication, customer profile
 <br/><br/>
 
 <a href="https://github.com/Rashini0926/ecommerce-platform">
-<img src="https://img.shields.io/badge/View_Repository-071B2D?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/View_Repository-080D19?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
@@ -228,8 +228,8 @@ An elderly companionship and check-in mobile application featuring companion mat
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/WebRTC-16476A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Accessibility-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/WebRTC-101B30?style=flat-square"/>
+<img src="https://img.shields.io/badge/Accessibility-1B2B48?style=flat-square"/>
 
 </td>
 
@@ -250,7 +250,7 @@ An Android mobile application for browsing, searching, comparing, and managing l
 <br/><br/>
 
 <a href="https://github.com/Rashini0926/Laptop.Hub">
-<img src="https://img.shields.io/badge/View_Repository-071B2D?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/View_Repository-080D19?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
@@ -268,7 +268,7 @@ My personal developer portfolio showcasing technical skills, software projects, 
 <br/><br/>
 
 <a href="https://portfolio-mu-beryl-31.vercel.app/">
-<img src="https://img.shields.io/badge/Visit_Website-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Visit_Website-1B2B48?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </td>
@@ -315,13 +315,13 @@ I believe that great software is not only functional but also reliable, maintain
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rashini0926&show_icons=true&hide_border=true&bg_color=071B2D&title_color=22D3EE&icon_color=22D3EE&text_color=E2E8F0&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rashini0926&show_icons=true&hide_border=true&bg_color=080D19&title_color=00D9FF&icon_color=00D9FF&text_color=F1F5F9&rank_icon=github"/>
 
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rashini0926&layout=compact&hide_border=true&bg_color=071B2D&title_color=22D3EE&text_color=E2E8F0&langs_count=8"/>
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rashini0926&layout=compact&hide_border=true&bg_color=080D19&title_color=00D9FF&text_color=F1F5F9&langs_count=8"/>
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=Rashini0926&hide_border=true&background=071B2D&stroke=16476A&ring=22D3EE&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=Rashini0926&hide_border=true&background=080D19&stroke=101B30&ring=00D9FF&fire=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D9FF&sideLabels=94A3B8&dates=94A3B8"/>
 
 </div>
 
@@ -333,7 +333,7 @@ I believe that great software is not only functional but also reliable, maintain
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rashini0926&bg_color=071B2D&color=22D3EE&line=0891B2&point=FFFFFF&area=true&area_color=16476A&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rashini0926&bg_color=080D19&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&area_color=1B2B48&hide_border=true"/>
 
 </div>
 
@@ -370,19 +370,19 @@ I'm always interested in learning new technologies, collaborating on meaningful 
 <br/>
 
 <a href="https://www.linkedin.com/in/rashini-wijesinghe/">
-<img src="https://img.shields.io/badge/LinkedIn-16476A?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-101B30?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:rashinichamodika552@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-101B30?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/Rashini0926">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-080D19?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://portfolio-mu-beryl-31.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-1B2B48?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -397,6 +397,6 @@ I'm always interested in learning new technologies, collaborating on meaningful 
 
 ⭐ Thank you for visiting my GitHub profile!
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071B2D,50:16476A,100:0891B2&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D19,50:101B30,100:1B2B48&height=120&section=footer"/>
 
 </div>
