@@ -1,15 +1,33 @@
 
-<!-- ==================== HEADER ==================== -->
+<!-- ==================== HERO SECTION ==================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071B2D,50:16476A,100:0891B2&height=230&section=header&text=Rashini%20Wijesinghe&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full-Stack%20Development%20%7C%20QA&descSize=16&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:071B2D,50:16476A,100:0891B2&height=8&section=header"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=850&lines=Final-Year+IT+Undergraduate+at+SLIIT;Full-Stack+Software+Developer;Software+Engineering+%26+QA+Enthusiast;Building.+Testing.+Learning.+Improving." alt="Typing SVG"/>
-</a>
+</div>
 
-<br/>
+<table>
+<tr>
+<td width="58%" valign="middle">
+
+<h1>Hi there, I'm Rashini 👋</h1>
+
+<h3>Rashini Wijesinghe</h3>
+
+<p>
+<strong>Final-Year IT Undergraduate | SLIIT</strong>
+</p>
+
+<p>
+Software Engineering · Full-Stack Development · Quality Assurance
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=0891B2&width=440&lines=Building+Modern+Applications;Developing+Secure+REST+APIs;Testing.+Debugging.+Improving.;Always+Learning+Something+New" alt="Typing Animation"/>
+
+<p>
+Passionate about building reliable, scalable and user-friendly software solutions.
+</p>
 
 <a href="https://portfolio-mu-beryl-31.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-071B2D?style=for-the-badge&logo=vercel&logoColor=22D3EE"/>
@@ -24,64 +42,98 @@
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Rashini0926&label=Profile%20Views&color=0891B2&style=flat-square"/>
+
 <img src="https://img.shields.io/github/followers/Rashini0926?label=Followers&style=flat-square&color=0891B2"/>
+
 <img src="https://img.shields.io/badge/Location-Sri%20Lanka-0891B2?style=flat-square"/>
 
-</div>
+</td>
 
----
+<td width="42%" align="center" valign="middle">
+
+<img src="./me.png" width="100%" alt="Rashini - Coding Girl Illustration"/>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0891B2,50:16476A,100:071B2D&height=4&section=footer"/>
+
+</div>
 
 <!-- ==================== ABOUT ME ==================== -->
 
 ## 👩‍💻 About Me
 
-I am a final-year **BSc (Hons) Information Technology undergraduate at SLIIT**, passionate about building reliable, scalable, and user-friendly software solutions.
+I am a final-year **BSc (Hons) Information Technology undergraduate at SLIIT**, passionate about software engineering, full-stack development, and software quality assurance.
 
-My interests span **Software Engineering, Full-Stack Web Development, and Software Quality Assurance**. I enjoy transforming ideas into functional applications, developing RESTful APIs, integrating systems, and improving software quality through testing and debugging.
+I enjoy developing modern web and mobile applications, designing RESTful APIs, integrating frontend and backend systems, and improving software reliability through systematic testing and debugging.
 
-- 🎓 Final-Year IT Undergraduate at SLIIT
+- 🎓 Final-Year Information Technology Undergraduate
 - 💻 Full-Stack Web & Mobile Application Development
-- ⚙️ RESTful API Development & System Integration
+- ⚙️ Backend Development & REST API Integration
 - 🧪 Software Testing & Quality Assurance
-- 🌱 Exploring Cloud Technologies, DevOps & Test Automation
-- 🤝 Open to collaboration and professional opportunities
+- 🌱 Exploring Cloud Computing, DevOps & Test Automation
+- 🤝 Open to Collaboration and Professional Opportunities
 - 📍 Based in Sri Lanka
 
 ---
 
 <!-- ==================== DEVELOPER PROFILE ==================== -->
 
-## ⚡ Developer Profile
+## ⚡ A Little More About Me
 
-```javascript
+```typescript
 const rashini = {
-  education: "BSc (Hons) Information Technology - SLIIT",
-  location: "Sri Lanka",
+  role: "Software Engineering & QA Enthusiast",
 
-  interests: [
-    "Software Engineering",
-    "Full-Stack Development",
-    "Quality Assurance",
-    "Cloud Technologies"
-  ],
-
-  frontend: ["React", "TypeScript", "Tailwind CSS"],
-  backend: ["Spring Boot", "Node.js", "Express.js", "Laravel"],
-  mobile: ["Flutter", "Dart", "Kotlin"],
-  databases: ["MySQL", "MongoDB", "PostgreSQL"],
-
-  testing: {
-    manual: ["Functional Testing", "Test Case Design"],
-    api: ["Postman", "REST API Testing"],
-    learning: ["Selenium Automation"]
+  education: {
+    degree: "BSc (Hons) Information Technology",
+    university: "SLIIT",
+    year: "Final Year"
   },
 
-  currentlyLearning: ["Cloud", "DevOps", "Test Automation"],
+  code: [
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "PHP",
+    "Dart",
+    "Kotlin",
+    "SQL"
+  ],
+
+  technologies: {
+    frontend: ["React", "Tailwind CSS", "Bootstrap"],
+    backend: ["Spring Boot", "Node.js", "Express.js", "Laravel"],
+    mobile: ["Flutter", "Android"],
+    databases: ["MySQL", "MongoDB", "PostgreSQL"],
+    cloud: ["Firebase", "Supabase", "Vercel"],
+    tools: ["Git", "GitHub", "Postman", "Docker"]
+  },
+
+  qualityAssurance: [
+    "Manual Testing",
+    "Functional Testing",
+    "API Testing",
+    "Test Case Design",
+    "Defect Reporting"
+  ],
+
+  currentlyLearning: [
+    "Test Automation",
+    "Cloud Computing",
+    "DevOps",
+    "Scalable System Architecture"
+  ],
 
   openTo: [
-    "Software Engineering Opportunities",
-    "Full-Stack Development Opportunities",
-    "Quality Assurance Opportunities"
+    "Software Engineering",
+    "Full-Stack Development",
+    "Quality Assurance"
   ],
 
   motto: "Code. Test. Learn. Improve. Repeat."
@@ -92,7 +144,7 @@ const rashini = {
 
 <!-- ==================== TECH STACK ==================== -->
 
-## 🛠️ Technical Arsenal
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -124,7 +176,7 @@ const rashini = {
 
 <img src="https://skillicons.dev/icons?i=git,github,postman,maven,figma,vscode,idea&theme=dark"/>
 
-### Software Testing & Quality Assurance
+### Testing & Quality Assurance
 
 <img src="https://img.shields.io/badge/Manual_Testing-071B2D?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/API_Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
@@ -143,128 +195,142 @@ const rashini = {
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
 <h3>🤖 AI Resume Optimizer</h3>
 
-An AI-powered resume analysis and optimization platform that provides intelligent recommendations, resume scoring, and personalized feedback.
+An AI-powered resume analysis and optimization platform featuring resume parsing, intelligent recommendations, optimization scoring, and personalized feedback.
 
-**Tech Stack**
+<br/>
 
 <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,mongodb&theme=dark"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Rashini0926/ai-resume-optimizer">
 <img src="https://img.shields.io/badge/View_Repository-071B2D?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>🏫 SLIIT-Nexus</h3>
 
-A smart campus operations management platform featuring resource bookings, maintenance ticketing, role-based authentication, and conflict detection.
+A smart campus operations management platform featuring resource booking, conflict detection, maintenance ticketing, role-based authentication, and real-time notifications.
 
-**Tech Stack**
+<br/>
 
 <img src="https://skillicons.dev/icons?i=react,java,spring,mongodb&theme=dark"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Rashini0926/it3030-paf-2026-smart-campus-WE-3.1-61">
 <img src="https://img.shields.io/badge/View_Repository-071B2D?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
 <h3>🛒 E-Commerce Platform</h3>
 
-A full-stack e-commerce application with secure authentication, customer profile management, responsive interfaces, and REST API integration.
+A full-stack e-commerce application with secure authentication, customer profile management, RESTful APIs, and responsive user interfaces.
 
-**Tech Stack**
+<br/>
 
 <img src="https://skillicons.dev/icons?i=react,laravel,php,mysql,tailwind&theme=dark"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Rashini0926/ecommerce-platform">
 <img src="https://img.shields.io/badge/View_Repository-071B2D?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>💙 CareLink</h3>
 
-An elderly companionship and check-in application featuring companion matching, scheduling, accessible interfaces, and real-time communication.
+An elderly companionship and check-in mobile application featuring companion matching, scheduling, accessible interfaces, and real-time video communication.
 
-**Tech Stack**
+<br/>
 
 <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,figma&theme=dark"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/WebRTC-16476A?style=flat-square"/>
 <img src="https://img.shields.io/badge/Accessibility-0891B2?style=flat-square"/>
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
 <h3>💻 Laptop Hub</h3>
 
-An Android application for browsing, searching, comparing, and managing laptop listings through a user-friendly mobile interface.
+An Android mobile application for browsing, searching, comparing, and managing laptop listings.
 
-**Tech Stack**
+<br/>
 
 <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Rashini0926/Laptop.Hub">
 <img src="https://img.shields.io/badge/View_Repository-071B2D?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>🌐 Developer Portfolio</h3>
 
-A personal developer portfolio showcasing my technical skills, software projects, academic background, and professional interests.
+My personal developer portfolio showcasing technical skills, software projects, academic background, and professional interests.
 
 <br/>
 
+<img src="https://skillicons.dev/icons?i=react,js,css,vercel&theme=dark"/>
+
+<br/><br/>
+
 <a href="https://portfolio-mu-beryl-31.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Website-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Visit_Website-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </td>
+
 </tr>
 </table>
 
 ---
 
-<!-- ==================== QA FOCUS ==================== -->
+<!-- ==================== QUALITY ASSURANCE ==================== -->
 
 ## 🧪 Software Quality Assurance
 
-I am interested in improving software reliability through systematic testing, debugging, and validation.
+I believe that great software is not only functional but also reliable, maintainable, and user-friendly.
 
-| Area | Skills & Interests |
+| Testing Area | Skills & Experience |
 | :--- | :--- |
 | Manual Testing | Functional Testing, Test Case Design & Execution |
-| API Testing | Postman, REST APIs, HTTP Status Codes, JSON Validation |
+| API Testing | Postman, REST APIs, JSON Validation, HTTP Status Codes |
 | Defect Management | Bug Identification, Documentation & Reporting |
-| Test Automation | Selenium Automation — Learning |
-| Software Development | SDLC, Agile Scrum, Git-Based Collaboration |
-| Database Testing | SQL Queries & Data Validation |
+| Test Automation | Selenium Automation — Currently Learning |
+| Database Validation | SQL Queries & Data Validation |
+| Development Practices | SDLC, Agile Scrum, Git-Based Collaboration |
+| Debugging | Troubleshooting & Application Reliability |
 
 ---
 
@@ -272,28 +338,28 @@ I am interested in improving software reliability through systematic testing, de
 
 ## 🎯 Current Focus
 
-- Building full-stack web and mobile applications.
-- Improving backend architecture and REST API development.
-- Strengthening software testing and automation skills.
-- Exploring cloud platforms and CI/CD workflows.
-- Contributing to collaborative software projects.
-- Growing as a Software Engineering and QA professional.
+- 🚀 Developing scalable full-stack applications.
+- ⚙️ Improving backend architecture and REST API development.
+- 📱 Building modern mobile applications.
+- 🧪 Strengthening software testing and automation skills.
+- ☁️ Exploring cloud platforms and DevOps practices.
+- 🤝 Contributing to collaborative software projects.
 
 ---
 
-<!-- ==================== GITHUB STATS ==================== -->
+<!-- ==================== GITHUB ANALYTICS ==================== -->
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rashini0926&show_icons=true&hide_border=true&bg_color=071B2D&title_color=22D3EE&icon_color=22D3EE&text_color=E2E8F0&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rashini0926&show_icons=true&hide_border=true&bg_color=071B2D&title_color=22D3EE&icon_color=22D3EE&text_color=E2E8F0&rank_icon=github"/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rashini0926&layout=compact&hide_border=true&bg_color=071B2D&title_color=22D3EE&text_color=E2E8F0&langs_count=8"/>
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rashini0926&layout=compact&hide_border=true&bg_color=071B2D&title_color=22D3EE&text_color=E2E8F0&langs_count=8"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Rashini0926&hide_border=true&background=071B2D&stroke=16476A&ring=22D3EE&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=Rashini0926&hide_border=true&background=071B2D&stroke=16476A&ring=22D3EE&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8"/>
 
 </div>
 
@@ -305,25 +371,25 @@ I am interested in improving software reliability through systematic testing, de
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rashini0926&bg_color=071B2D&color=22D3EE&line=0891B2&point=FFFFFF&area=true&area_color=16476A&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rashini0926&bg_color=071B2D&color=22D3EE&line=0891B2&point=FFFFFF&area=true&area_color=16476A&hide_border=true"/>
 
 </div>
 
 ---
 
-<!-- ==================== SNAKE ANIMATION ==================== -->
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
 <!--
-Enable the snake workflow before uncommenting this section.
+Uncomment this section after successfully running the snake workflow.
 
 ## 🐍 Contribution Snake
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rashini0926/Rashini0926/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rashini0926/Rashini0926/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Rashini0926/Rashini0926/output/github-contribution-grid-snake.svg"/>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rashini0926/Rashini0926/output/github-contribution-grid-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rashini0926/Rashini0926/output/github-contribution-grid-snake.svg"/>
+<img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Rashini0926/Rashini0926/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
@@ -342,32 +408,30 @@ I'm always interested in learning new technologies, collaborating on meaningful 
 <br/>
 
 <a href="https://www.linkedin.com/in/rashini-wijesinghe/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-16476A?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-16476A?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:rashinichamodika552@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/Rashini0926">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://portfolio-mu-beryl-31.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### Open to Opportunities
+### 💼 Open to Opportunities
 
 **Software Engineering • Full-Stack Development • Quality Assurance**
 
 <br/>
 
-> "Code. Test. Learn. Improve. Repeat."
-
-<br/>
+### ✨ Code. Test. Learn. Improve. Repeat.
 
 ⭐ Thank you for visiting my GitHub profile!
 
